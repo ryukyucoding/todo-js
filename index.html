@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>todo list</h1>
+            <div class="input-section">
+                <div class="add-todo-section">
+                    <input type="text" id="new-todo" placeholder="new todo">
+                    <button id="add-btn">add</button>
+                </div>
+                <textarea id="description" placeholder="description"></textarea>
+            </div>
+        </div>
+        
+        <div class="todo-list" id="todo-list">
+            <div class="todo-item" data-id="1">
+                <div class="todo-content">
+                    <input type="checkbox" class="todo-checkbox">
+                    <span class="todo-text">todo 1</span>
+                    <button class="delete-btn">delete</button>
+                </div>
+                <div class="todo-description hidden">This is the description for todo 1</div>
+            </div>
+            <div class="todo-item" data-id="2">
+                <div class="todo-content">
+                    <input type="checkbox" class="todo-checkbox">
+                    <span class="todo-text">todo 2</span>
+                    <button class="delete-btn">delete</button>
+                </div>
+                <div class="todo-description hidden">This is the description for todo 2</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
